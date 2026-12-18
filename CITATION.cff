@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If you use VanishGS in your research, please cite our ICLR 2027 paper."
+type: software
+title: "VanishGS"
+authors:
+  - family-names: Chen
+    given-names: Zhang
+  - family-names: Yu
+    given-names: Mengting
+  - family-names: Wan
+    given-names: Shuai
+  - family-names: Yang
+    given-names: Fuzheng
+  - family-names: Hou
+    given-names: Junhui
+repository-code: "https://github.com/ZhangChen2022/VanishGS-code"
+url: "https://zhangchen2022.github.io/VanishGS/"
+preferred-citation:
+  type: conference-paper
+  title: "VanishGS: Dual-Path Modeling of Primitive Disappearance for Pruning 3D Gaussian Splatting"
+  authors:
+    - family-names: Chen
+      given-names: Zhang
+    - family-names: Yu
+      given-names: Mengting
+    - family-names: Wan
+      given-names: Shuai
+    - family-names: Yang
+      given-names: Fuzheng
+    - family-names: Hou
+      given-names: Junhui
+  conference:
+    name: International Conference on Learning Representations
+  collection-title: International Conference on Learning Representations
+  year: 2027
+  url: "https://zhangchen2022.github.io/VanishGS/assets/VanishGS.pdf"
